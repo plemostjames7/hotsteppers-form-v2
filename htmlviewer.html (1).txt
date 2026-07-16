@@ -1,0 +1,257 @@
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- HEADER BANNER -->
+<div class="w-full bg-[#132257] py-6 mb-6 text-center text-white font-bold text-3xl shadow-lg">
+  ⚽ Tottenham Hotsteppers Registration 2026/27 ⚽
+</div>
+
+<!-- MAIN FORM SECTION -->
+<div id="formSection" class="min-h-screen bg-[#132257] flex items-center justify-center p-6">
+  <form id="whatsappForm" class="bg-white shadow-xl rounded-xl p-8 w-full max-w-lg space-y-6">
+
+    <h2 class="text-2xl font-bold text-[#132257] text-center">
+      Registration Form
+    </h2>
+
+    <!-- Success Message -->
+    <div id="successMsg" class="hidden bg-green-100 text-green-700 p-3 rounded-lg text-center">
+      Your details look good — opening WhatsApp now.
+    </div>
+
+    <!-- Error Message -->
+    <div id="errorMsg" class="hidden bg-red-100 text-red-700 p-3 rounded-lg text-center">
+      Please fix the errors below.
+    </div>
+
+    <!-- Full Name -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Full Name</label>
+      <input type="text" id="name" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="nameError">Name is required.</p>
+    </div>
+
+    <!-- Email -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Email</label>
+      <input type="email" id="email" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="emailError">Enter a valid email.</p>
+    </div>
+
+    <!-- WhatsApp Number -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">WhatsApp Number</label>
+      <input type="text" id="phone" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="phoneError">Enter a valid WhatsApp number.</p>
+    </div>
+
+    <!-- Mobile Number -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Mobile Number</label>
+      <input type="text" id="mobile" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="mobileError">Enter a valid mobile number.</p>
+    </div>
+
+    <!-- FA FAN Number -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">FA FAN Number</label>
+      <input type="text" id="fanfan" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="fanfanError">FA FAN Number is required.</p>
+    </div>
+
+    <!-- Address -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Address</label>
+      <textarea id="address" required class="w-full border border-gray-300 rounded-lg px-4 py-2 h-20"></textarea>
+      <p class="text-red-600 text-sm mt-1 hidden" id="addressError">Address is required.</p>
+    </div>
+
+    <!-- Date of Birth -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Date of Birth</label>
+      <input type="date" id="dob" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="dobError">Date of Birth is required.</p>
+    </div>
+
+    <!-- Emergency Contact -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Emergency Contact Name</label>
+      <input type="text" id="emergencyName" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="emergencyNameError">Required.</p>
+    </div>
+
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Emergency Contact Number</label>
+      <input type="text" id="emergencyPhone" required class="w-full border border-gray-300 rounded-lg px-4 py-2">
+      <p class="text-red-600 text-sm mt-1 hidden" id="emergencyPhoneError">Required.</p>
+    </div>
+
+    <!-- Medical Conditions -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Medical Conditions (if any)</label>
+      <textarea id="medical" class="w-full border border-gray-300 rounded-lg px-4 py-2 h-20"></textarea>
+    </div>
+
+    <!-- Allergies -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Allergies (if any)</label>
+      <textarea id="allergies" class="w-full border border-gray-300 rounded-lg px-4 py-2 h-20"></textarea>
+    </div>
+
+    <!-- Registration Type -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Registration Type</label>
+      <select id="registration" class="w-full border border-gray-300 rounded-lg px-4 py-2">
+        <option value="Tottenham Hotsteppers">Tottenham Hotsteppers</option>
+        <option value="Non Playing Membership">Non Playing Membership</option>
+      </select>
+    </div>
+
+    <!-- Other Information -->
+    <div>
+      <label class="block text-[#132257] font-medium mb-1">Any Other Information we should know</label>
+      <textarea id="requirements" class="w-full border border-gray-300 rounded-lg px-4 py-2 h-24"></textarea>
+    </div>
+
+    <!-- Consent -->
+    <div class="space-y-2">
+      <label class="flex items-center gap-3">
+        <input type="checkbox" id="consent1" class="w-5 h-5">
+        <span class="text-[#132257]">I confirm all information provided is accurate.</span>
+      </label>
+
+      <label class="flex items-center gap-3">
+        <input type="checkbox" id="consent2" class="w-5 h-5">
+        <span class="text-[#132257]">I consent to Tottenham Hotsteppers storing my data securely.</span>
+      </label>
+
+      <p class="text-red-600 text-sm mt-1 hidden" id="consentError">You must agree to both consents.</p>
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" id="submitBtn"
+      class="w-full bg-[#132257] text-white font-semibold py-3 rounded-lg hover:bg-blue-900 transition flex items-center justify-center gap-2">
+      <span id="btnText">Submit Registration</span>
+      <span id="loading" class="hidden animate-spin border-2 border-white border-t-transparent rounded-full w-5 h-5"></span>
+    </button>
+
+  </form>
+</div>
+
+<!-- FOOTER -->
+<div class="w-full bg-white py-6 mt-10 text-center text-[#132257] font-medium shadow-inner">
+  <p>Tottenham Hotsteppers FC</p>
+  <p>Email: tottenham.hotsteppers.wfc@gmail.com</p>
+  <p>WhatsApp: 447751203547</p>
+  <p>Website: facebook.com/tottenhamhotstepperswfc</p>
+</div>
+
+
+<!-- QR VERSION -->
+<div class="w-full text-center mt-10 mb-10">
+  <h3 class="text-white text-xl font-bold mb-4">Scan to Message Us on WhatsApp</h3>
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/447751203547"
+       class="mx-auto rounded-lg shadow-lg bg-white p-2">
+</div>
+
+<!-- THANK YOU PAGE -->
+<div id="thankYouPage" class="hidden min-h-screen bg-[#132257] flex flex-col items-center justify-center p-10 text-white">
+  <h1 class="text-4xl font-bold mb-6">Thank You for Registering!</h1>
+  <p class="text-xl mb-6 text-center max-w-xl">
+    Your registration has been submitted successfully.  
+    We will contact you shortly via WhatsApp or email.
+  </p>
+
+  <a href="#" onclick="returnToForm()"
+     class="bg-white text-[#132257] font-bold px-6 py-3 rounded-lg shadow hover:bg-gray-200 transition">
+     Return to Registration Form
+  </a>
+</div>
+
+<script>
+function validateEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+function validatePhone(num) {
+  return /^[0-9+\s-]{7,15}$/.test(num);
+}
+
+document.getElementById("whatsappForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let valid = true;
+
+    const name = name.value.trim();
+    const email = email.value.trim();
+    const phone = phone.value.trim();
+    const mobile = mobile.value.trim();
+    const fanfan = fanfan.value.trim();
+    const address = address.value.trim();
+    const dob = dob.value.trim();
+    const emergencyName = emergencyName.value.trim();
+    const emergencyPhone = emergencyPhone.value.trim();
+    const medical = medical.value.trim();
+    const allergies = allergies.value.trim();
+    const registration = registration.value;
+    const requirements = requirements.value.trim();
+    const consent1 = consent1.checked;
+    const consent2 = consent2.checked;
+
+    document.querySelectorAll("p[id$='Error']").forEach(el => el.classList.add("hidden"));
+    errorMsg.classList.add("hidden");
+
+    if (!name) { valid = false; nameError.classList.remove("hidden"); }
+    if (!validateEmail(email)) { valid = false; emailError.classList.remove("hidden"); }
+    if (!validatePhone(phone)) { valid = false; phoneError.classList.remove("hidden"); }
+    if (!validatePhone(mobile)) { valid = false; mobileError.classList.remove("hidden"); }
+    if (!fanfan) { valid = false; fanfanError.classList.remove("hidden"); }
+    if (!address) { valid = false; addressError.classList.remove("hidden"); }
+    if (!dob) { valid = false; dobError.classList.remove("hidden"); }
+    if (!emergencyName) { valid = false; emergencyNameError.classList.remove("hidden"); }
+    if (!validatePhone(emergencyPhone)) { valid = false; emergencyPhoneError.classList.remove("hidden"); }
+    if (!consent1 || !consent2) { valid = false; consentError.classList.remove("hidden"); }
+
+    if (!valid) {
+      errorMsg.classList.remove("hidden");
+      return;
+    }
+
+    loading.classList.remove("hidden");
+    btnText.textContent = "Processing...";
+    successMsg.classList.remove("hidden");
+
+    const adminNumber = "447751203547";
+
+    const message =
+      `New Registration:%0A` +
+      `Name: ${name}%0A` +
+      `Email: ${email}%0A` +
+      `WhatsApp: ${phone}%0A` +
+      `Mobile: ${mobile}%0A` +
+      `FA FAN Number: ${fanfan}%0A` +
+      `Address: ${address}%0A` +
+      `DOB: ${dob}%0A` +
+      `Emergency Contact: ${emergencyName} (${emergencyPhone})%0A` +
+      `Medical Conditions: ${medical}%0A` +
+      `Allergies: ${allergies}%0A` +
+      `Registration Type: ${registration}%0A` +
+      `Other Info: ${requirements}`;
+
+    const url = `https://wa.me/${adminNumber}?text=${message}`;
+
+    setTimeout(() => {
+      window.open(url, "_blank");
+      showThankYouPage();
+    }, 800);
+});
+
+function showThankYouPage() {
+  document.getElementById("formSection").classList.add("hidden");
+  document.getElementById("thankYouPage").classList.remove("hidden");
+}
+
+function returnToForm() {
+  document.getElementById("thankYouPage").classList.add("hidden");
+  document.getElementById("formSection").classList.remove("hidden");
+}
+</script>
